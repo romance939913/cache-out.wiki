@@ -23,7 +23,7 @@ watch lists
 
 transactions
 |col_name|data_type|details|
-|---|---|---|---|---|
+|---|---|---|
 |id|integer|not_null, primary_key|
 |transaction_amt|integer|not_null|
 |transaction_price|float|not_null|
