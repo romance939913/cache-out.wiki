@@ -53,4 +53,5 @@
     tickerSearchForm: ["That is not a valid ticker"]
   },
   session: { currentUserId: 53 }
-}```
+}
+```
