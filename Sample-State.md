@@ -9,7 +9,7 @@
         cash: 10000000      
       }
     },
-    watchlist: {
+    watchList: {
       1: {
         id: 1,
         user_id: 53,
@@ -42,4 +42,4 @@
     tickerSearchForm: ["That is not a valid ticker"]
   },
   session: { currentUserId: 25 }
-}
+}```
