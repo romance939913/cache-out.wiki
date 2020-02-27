@@ -21,7 +21,7 @@
 |`user_id`|integer|not_null, indexed, `foreign_key`|
 |`stock_id`|integer|not_null, indexed, `foreign_key`|
 |`total_shares`|integer|not_null,|
-
+* foreign_key user_id will reference id in users table
 
 `watch_lists`
 |col_name|data_type|details|
