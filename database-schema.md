@@ -14,7 +14,7 @@ stocks
 |id|integer|not_null, primary_key| 
 |ticker|string|not_null, indexed, unique|
 
-watch lists
+watch_lists
 |col_name|data_type|details|
 |---|---|---|
 |id|integer|not_null, primary_key|
@@ -28,5 +28,5 @@ transactions
 |transaction_amt|integer|not_null|
 |transaction_price|float|not_null|
 |total_shares|integer|not_null|
-|user_id|integer|not_null, indexed, foreign_key|
-|ticker_id|integer|not_null, indexed, foreign_key|
+|user_id|integer|not_null, indexed, `foreign_key`|
+|ticker_id|integer|not_null, indexed, `foreign_key`|
