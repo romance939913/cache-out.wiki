@@ -1,5 +1,5 @@
 `users`
-|`col_name`|`data_type`|`details`|
+|col_name|data_type|details|
 |---|---|---|
 |`id`|integer|not_null, primary_key|
 |`username`|string|not_null, indexed, unique|
@@ -9,27 +9,27 @@
 |`session_token`|string|not_null, indexed, unique|
 
 `stocks`
-|`col_name`|`data_type`|`details`|
+|col_name|data_type|details|
 |---|---|---|
 |`id`|integer|not_null, primary_key| 
 |`ticker`|string|not_null, indexed, unique|
 
 `holdings`
-|`col_name`|`data_type|`details`|
+|col_name|data_type|details|
 |---|---|---|
 |   |   |   |
 |   |   |   |
 |   |   |   |
 
 `watch_lists`
-|`col_name`|`data_type`|`details`|
+|col_name|data_type|details|
 |---|---|---|
 |id|integer|not_null, primary_key|
 |user_id|integer|not_null, indexed, foreign_key|
 |stock_id|integer|not_null, indexed, foreign_key
 
 `transactions`
-|`col_name`|`data_type`|`details`|
+|col_name|data_type|details|
 |---|---|---|
 |`id`|integer|not_null, primary_key|
 |`transaction_amt`|integer|not_null|
