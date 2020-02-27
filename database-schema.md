@@ -25,8 +25,8 @@
 |col_name|data_type|details|
 |---|---|---|
 |id|integer|not_null, primary_key|
-|user_id|integer|not_null, indexed, foreign_key|
-|stock_id|integer|not_null, indexed, foreign_key
+|user_id|integer|not_null, indexed, `foreign_key`|
+|stock_id|integer|not_null, indexed, `foreign_key`|
 
 `transactions`
 |col_name|data_type|details|
