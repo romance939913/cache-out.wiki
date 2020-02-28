@@ -1,4 +1,4 @@
-**users**### 
+**users**
 |col_name|data_type|details|
 |---|---|---|
 |`id`|integer|not_null, primary_key|
@@ -8,7 +8,7 @@
 |`session_token`|string|not_null, indexed, unique|
 |`cash`|float|not_null|
 
-`### **stocks**`
+`**stocks**`
 |col_name|data_type|details|
 |---|---|---|
 |`id`|integer|not_null, primary_key| 
