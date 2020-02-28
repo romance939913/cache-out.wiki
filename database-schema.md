@@ -1,4 +1,4 @@
-**users**
+### users
 |col_name|data_type|details|
 |---|---|---|
 |`id`|integer|not_null, primary_key|
@@ -14,7 +14,7 @@
 |`id`|integer|not_null, primary_key| 
 |`ticker`|string|not_null, indexed, unique|
 
-`holdings`
+### holdings
 |col_name|data_type|details|
 |---|---|---|
 |`id`|integer|not_null, primary_key|
@@ -24,7 +24,7 @@
 * user_id references users
 * stock_id references stocks
 
-`watch_lists`
+### watch_lists
 |col_name|data_type|details|
 |---|---|---|
 |`id`|integer|not_null, primary_key|
@@ -33,7 +33,7 @@
 * user_id references users
 * stock_id references stocks
 
-`transactions`
+### transactions
 |col_name|data_type|details|
 |---|---|---|
 |`id`|integer|not_null, primary_key|
