@@ -1,13 +1,13 @@
 Frontend Routes
 
-* Root
+Root
 
-** App
-** NavBar
-** Main Component
-** Footer
-* /
-** Splash
+App
+NavBar
+(main component)
+Footer
+/
+
 Splash
 /login
 
@@ -20,6 +20,7 @@ SessionForm
 overall graph of portfolio performance
 list of positions held in portfolio
 tickers saved to watchlist
+NewsFeed
 /ticker
 
 graph showing performance history
