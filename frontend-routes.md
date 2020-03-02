@@ -6,26 +6,26 @@ App
 NavBar
 (main component)
 Footer
+
 /
-
 Splash
+
 /login
-
 SessionForm
+
 /signup
-
 SessionForm
-/homepage
 
+/homepage
 overall graph of portfolio performance
 list of positions held in portfolio
 tickers saved to watchlist
 NewsFeed
-/ticker
 
+/ticker
 graph showing performance history
 transaction form
 company information
-/history
 
+/history
 transactions
